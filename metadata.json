@@ -1,0 +1,6 @@
+{
+  "name": "CLLMSP Curriculum Workspace",
+  "description": "Collaborative Bento Grid curriculum development board for Certified LLM Security Professional certification courseware authoring and simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
